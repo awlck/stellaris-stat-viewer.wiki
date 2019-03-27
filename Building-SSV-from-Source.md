@@ -29,7 +29,7 @@ If you just want to build and run the current development version of SSV:
 1. Open a Visual Studio command prompt: seach the start menu for "Native Tools Command Prompt" and launch the version that corresponds to your architecture (i.e. "x64" on a 64-bit system).
 2. Navigate to where you cloned the repository&nbsp;/ extracted the source code ZIP: `cd C:\Users\You\Documents\Development\stellaris-stat-viewer`
 3. Create a new directory for CMake to do its thing in, and switch into that.
-3. Run CMake. Be sure to give it the path to where you installed Qt: `cmake -DCMAKE_PREFIX_PATH="C:/path/to/Qt/5.12.2" -G "NMake Makefiles" ..`
+3. Run CMake. Be sure to give it the path to where you installed Qt: `cmake -DCMAKE_PREFIX_PATH="C:/path/to/Qt/5.12.2/msvc2017_64" -G "NMake Makefiles" ..`
 4. Run NMake: `nmake`
 5. There should now be a `stellaris_stat_viewer.exe` in the directory you ran NMake in.
 
